@@ -1,0 +1,25 @@
+div {
+     height: 200px;    
+     width: 200px; 
+     margin-bottom: 15px;
+    }
+
+#a  {
+    background-color: blue;
+     }
+#b   {
+    background-color: yellow;
+     }
+#c   {
+    background-color: red;
+     }
+#d   {
+    background-color: green;
+     }
+
+#key   {
+    border:solid 3px black;
+    background-color : white;
+     }
+
+
